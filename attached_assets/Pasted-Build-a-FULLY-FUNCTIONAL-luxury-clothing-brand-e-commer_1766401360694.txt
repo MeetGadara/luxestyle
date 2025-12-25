@@ -1,0 +1,132 @@
+Build a FULLY FUNCTIONAL luxury clothing brand e-commerce website with advanced 3D animations and premium UI/UX.
+
+⚠️ Important rules:
+
+Generate complete runnable code (not design only)
+
+All buttons must be clickable and responsive
+
+Must run directly on Replit
+
+No dummy UI — real working flows
+
+🛠️ Tech Stack (Mandatory)
+
+HTML5
+
+CSS3 (Glassmorphism / Liquid Glass UI)
+
+JavaScript (ES6)
+
+GSAP + ScrollTrigger (CDN)
+
+Three.js (3D effects)
+
+Smooth scrolling (Lenis / Locomotive – CDN)
+
+🎨 Design Requirements
+
+Luxury, premium fashion brand vibe
+
+Dark minimal color palette with soft highlights
+
+Liquid Glass navbar, cards & modals
+
+3D hover effects on product cards
+
+Custom cursor & micro-interactions
+
+Smooth page transitions
+
+📄 Pages (All Must Be Real & Clickable)
+
+Home
+
+Collections
+
+Men
+
+Women
+
+Accessories
+
+Product Detail Page
+
+Cart
+
+Checkout
+
+🛍️ Product & Cart Functionality
+
+Product grid with 3D hover animation
+
+Product detail page includes:
+
+Size selector (XS, S, M, L, XL)
+
+Quantity selector
+
+Animated Add to Cart button
+
+Cart system using LocalStorage
+
+Update quantity & remove items
+
+Real-time price updates
+
+💳 Payment Gateway
+
+Create a working checkout flow
+
+Simulated or test-mode payment system
+
+Form validation
+
+Payment success & failure screens with animation
+
+🌀 Animations & Effects
+
+GSAP scroll-based animations
+
+Section reveal on scroll
+
+Text split animation
+
+Parallax images
+
+Liquid glass blur effects
+
+3D hover tilt on cards & buttons
+
+🧾 Footer (Complete Clothing Brand Footer)
+
+About brand
+
+Customer support
+
+Shipping & returns
+
+Privacy policy
+
+Terms & conditions
+
+Social icons with hover animations
+
+📂 Project Structure (Required)
+/public
+├── index.html
+├── collections.html
+├── men.html
+├── women.html
+├── accessories.html
+├── product.html
+├── cart.html
+├── checkout.html
+├── css/style.css
+├── js/main.js
+├── js/cart.js
+├── js/animations.js
+
+🎯 Final Goal
+
+Create a production-ready luxury fashion website with 3D motion, smooth scrolling, glass UI, and full e-commerce functionality suitable for award-winning inspiration.
